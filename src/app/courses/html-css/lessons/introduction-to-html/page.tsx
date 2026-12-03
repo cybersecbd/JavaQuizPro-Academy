@@ -254,7 +254,7 @@ export default function IntroductionToHTML() {
 
           {/* NEXT LESSON */}
           <Link
-            href="/courses/html-css"
+            href="/courses/html-css/lessons/html-elements-tags"
             className="group block rounded-2xl bg-[#292824] p-8 text-white transition duration-300 hover:-translate-y-1 hover:bg-[#37342E]"
           >
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D9A78F]">{t("NEXT LESSON")}</p>
