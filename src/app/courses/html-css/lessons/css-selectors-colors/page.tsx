@@ -223,7 +223,7 @@ export default function CSSSelectorsColors() {
 
             <div className="flex flex-wrap justify-between gap-4 border-t border-[#E9E5DF] pt-8">
               <a href="/courses/html-css" className="text-sm text-[#777] hover:text-[#D66A45]">{t("← Course overview")}</a>
-              <a href="/courses/html-css" className="rounded-full bg-[#D66A45] px-6 py-3 text-sm font-semibold text-white hover:bg-[#B95736]">{t("Next lesson →")}</a>
+              <a href="/courses/html-css/lessons/css-layout-flexbox" className="rounded-full bg-[#D66A45] px-6 py-3 text-sm font-semibold text-white hover:bg-[#B95736]">{t("Next lesson →")}</a>
             </div>
           </article>
 

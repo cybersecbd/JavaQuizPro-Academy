@@ -297,7 +297,7 @@ export default function CSSGridResponsive() {
               >{t("← Course overview")}</a>
 
               <a
-                href="/courses/html-css"
+               href="/courses/html-css/lessons/css-transitions-animations"
                 className="rounded-full bg-[#D66A45] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#B95736]"
               >{t("Next lesson →")}</a>
             </div>

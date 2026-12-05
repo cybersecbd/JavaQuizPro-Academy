@@ -86,7 +86,7 @@ export default function IntroductionToCSS() {
           </Link>
 
           <Link
-            href="/courses/html-css"
+            href="/courses/html-css/lessons/css-selectors-colors"
             className="text-sm text-[#77736D] transition hover:text-[#D66A45]"
           >{t("← Back to course")}</Link>
         </div>
